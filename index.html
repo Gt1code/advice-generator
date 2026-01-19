@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <title>Advice generator app</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+
+  <body>
+    <main>
+      <section class="container">
+        <h2 class="advice"></h2>
+        <p class="advice-content"></p>
+
+        <!-- mobile screen pattern divider -->
+        <div class="divider-container mobile">
+          <img
+            class="divider"
+            src="./images/pattern-divider-mobile.svg"
+            alt="pattern divider"
+          />
+        </div>
+        <!-- desktop screen pattern divider -->
+        <div class="divider-container desktop">
+          <img
+            class="divider"
+            src="./images/pattern-divider-desktop.svg"
+            alt="pattern divider"
+          />
+        </div>
+
+        <button class="shuffle-icon-container" id="shuffle-btn">
+          <img src="/images/icon-dice.svg" alt="dice icon" />
+        </button>
+      </section>
+    </main>
+  </body>
+</html>
